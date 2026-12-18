@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RISE Warwick – Cheapest 7g & 14g Flower (Dec 18, 2026)</title>
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--ink:#1d2320;--muted:#6b726e;--line:#e3e1da;--green:#2f6b4f;--gs:#e4efe8;--amber:#a86a12;--as:#fbf0dc;--ind:#7c3aed;--sat:#ff7a00;--hyb:#0f52ba;--on:#fff;--on-s:#1d2320}
+@media (prefers-color-scheme:dark){:root{--bg:#141716;--card:#1d2120;--ink:#e9ece9;--muted:#9aa39e;--line:#2d3330;--green:#7cc49d;--gs:#1f3229;--amber:#e3a64a;--as:#3a2d17;--ind:#a78bfa;--sat:#ff9a2e;--hyb:#5b9bf0;--on:#10140f;--on-s:#10140f}}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header,main{max-width:1150px;margin:auto;padding:0 20px}
+header{padding-top:24px}
+h1{margin:0 0 4px;font-size:1.5rem}
+.sub{color:var(--muted);font-size:.9rem}
+.podium{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.pod{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.pod.first{border:2px solid var(--green);background:var(--gs)}
+.lbl{font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.big{font-size:1.6rem;font-weight:750;color:var(--green)}
+.pod .nm{font-weight:600}.pod a{color:inherit}
+.how{font-size:.82rem;color:var(--muted)}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin:18px 0 14px;position:sticky;top:0;z-index:2}
+input[type=search]{flex:1 1 160px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 12px;cursor:pointer;font:inherit;font-size:.85rem}
+.chip.on{background:var(--green);border-color:var(--green);color:#fff}
+select{padding:7px 8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
+label.tog{display:flex;align-items:center;gap:6px;font-size:.85rem}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);white-space:nowrap}
+.num{text-align:right}
+tr:last-child td{border-bottom:0}
+tr.t-Indica{--c:var(--ind)}tr.t-Sativa{--c:var(--sat)}tr.t-Hybrid{--c:var(--hyb)}
+tr.row td{border-bottom:0;box-shadow:inset 0 2px 0 var(--c),inset 0 -2px 0 var(--c)}
+.legend{font-size:.8rem;color:var(--muted);margin-top:8px}
+.legend span{margin-left:12px;color:var(--ink)}.legend span::before{content:attr(data-l);display:inline-block;width:16px;height:16px;border-radius:4px;background:var(--c);color:var(--on);font:800 .65rem/16px system-ui,sans-serif;text-align:center;margin-right:6px;vertical-align:-3px}.legend span.s::before{color:var(--on-s)}
+tr.row td.sw{width:38px;padding:10px 0 0 12px}
+tr.row td.sw i{display:block;width:22px;height:22px;border-radius:5px;background:var(--c);color:var(--on);font:800 .75rem/22px system-ui,sans-serif;text-align:center}tr.t-Sativa td.sw i{color:var(--on-s)}
+.nm{font-weight:650}
+.nm a{color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.small{font-size:.8rem;color:var(--muted)}
+.type{font-size:.7rem;font-weight:700;padding:1px 7px;border-radius:999px;border:1px solid currentColor}
+.Indica{color:var(--ind)}.Sativa{color:var(--sat)}.Hybrid{color:var(--hyb)}
+.tag{display:inline-block;font-size:.72rem;font-weight:600;padding:2px 7px;border-radius:6px;margin:2px 4px 0 0}
+.tag.form{background:var(--gs);color:var(--green)}.tag.deal{background:var(--as);color:var(--amber)}.tag.warn{border:1px dashed var(--amber);color:var(--amber)}
+.money{font-weight:700;font-variant-numeric:tabular-nums}.best{color:var(--green)}
+s{color:var(--muted);font-weight:400}
+.empty{color:var(--muted);padding:24px;text-align:center}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-top:14px}
+summary{cursor:pointer;font-weight:650}
+details ul{margin:8px 0 0;padding-left:20px}
+footer{color:var(--muted);font-size:.8rem;margin:18px 0 40px}
+@media (max-width:700px){
+header,main{padding:0 12px}header{padding-top:16px}h1{font-size:1.25rem}
+.podium{grid-template-columns:1fr 1fr;gap:8px}.pod{padding:10px}.big{font-size:1.15rem}.pod .nm{font-size:.85rem}.how{font-size:.75rem}
+.controls{position:static;padding:10px;gap:8px}input[type=search]{flex-basis:100%}
+.chips{flex-wrap:nowrap;overflow-x:auto;width:100%;scrollbar-width:none}.chip{white-space:nowrap;padding:5px 11px}
+table,thead,tbody,tr,td{display:block}thead{display:none}
+tr{border-bottom:1px solid var(--line);padding:8px 0}td{border:0;padding:4px 12px}
+tr.row td{border-bottom:0;box-shadow:none}tr.row{border-top:2px solid var(--c);border-bottom:2px solid var(--c)}tr.row td.sw{width:auto;padding:4px 12px}tr.row td.sw i{width:24px;height:24px;line-height:24px}td.num{text-align:left}td[data-l]::before{content:attr(data-l)": ";color:var(--muted);font-size:.8rem}}
+</style>
+</head>
+<body>
+<header>
+<h1>RISE Warwick: Cheapest 7g & 14g Flower</h1>
+<div class="sub">Rebuilt <b>Fri, Dec 18, 2026</b>. RYTHM mini buds and mixed buds were rechecked on the menu today. Every other brand is carried over from Dec 15 and marked "Dec 15 price". RISE's banner today says <b>30% off Good Green and &amp;Shine, ending soon</b>; I can't tell how it applies to the Good Green prices below, so check at checkout. Click a product name to open it on RISE. Prices change, so confirm at the counter.</div>
+<div class="legend">Type color:<span data-l="I" style="--c:var(--ind)">Indica</span><span class="s" data-l="S" style="--c:var(--sat)">Sativa</span><span data-l="H" style="--c:var(--hyb)">Hybrid</span></div>
+<div class="podium" id="podium"></div>
+</header>
+<main>
+<section class="controls">
+<input type="search" id="q" placeholder="Search strain or brand…">
+<div class="chips" id="size"></div><div class="chips" id="form"></div><div class="chips" id="type"></div>
+<select id="sort"><option value="ppg">Sort: cheapest per gram</option><option value="thc">Sort: highest THC</option><option value="name">Sort: name A–Z</option></select>
+<label class="tog"><input type="checkbox" id="deal"> Apply multi-buy deals</label>
+</section>
+<table>
+<thead><tr><th>#</th><th>Product</th><th>Type</th><th class="num">THC</th><th class="num">You pay</th><th class="num">Per gram</th><th class="num">Cost for 7g</th><th class="num">Cost for 14g</th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+<details><summary>How the prices are worked out</summary><ul>
+<li><b>Cost for 7g / 14g</b> = price per gram × 7 or × 14, using the deal price when "Apply multi-buy deals" is on.</li>
+<li><b>RYTHM Mini Buds (7g):</b> buy 2, get 25% off (still listed on today's menu).</li>
+<li><b>Good Green Ground Flower (7g)</b> is the "shake" (pre-ground flower). The deal is 2 for $58, so $35 bags count as $29 each. Bags already marked below $35 show their shelf price.</li>
+<li>Crossed-out prices are shelf markdowns, with no multi-buy needed.</li></ul></details>
+<footer>The menu page only loads about a dozen RYTHM flower items of its 236, so the other brands' prices and links are from my Dec 15 search of RISE's site and weren't rechecked today.</footer>
+</main>
+<script>
+const B={R:["RYTHM","rythm"],G:["Good Green","good-green"],F:["Fire Ganja","fire-ganja"],C:["CMS Gardens","cms-gardens"],L:["Loud","loud"],K:["Constellations","constellations"],T:["Talaria","talaria"]};
+const FM={M:"Mini Buds",X:"Mixed Buds",F:"Flower",G:"Ground Flower",S:"Smalls",P:"Popcorn"},TY={I:"Indica",S:"Sativa",H:"Hybrid"};
+const BASE="https://risecannabis.com/dispensaries/rhode-island/warwick/4939/recreational-menu/product/";
+const VER=new Set([199813,2060694,2826297,2590326,2357204,281041,661601,2476413,2476577]);
+const D=[
+[199813,"R","Brownie Scout","M","I",26.4,7,40],[2378551,"R","Brownie Points","M","I",24.5,7,40],[2060694,"R","Rose Gold Runtz","M","H",23.7,7,35],
+[2826297,"R","Blueberry Diesel","M","S",24.4,7,45],[2590326,"R","Yellow Mermaid","M","S",22.5,7,40],[2357204,"R","Animal Scout","M","I",27.6,7,40],
+[281041,"R","Afternoon Delight #4","M","H",26.6,7,40],[661601,"R","Animal Face","M","I",30.1,7,40],[2502765,"R","Graham Cracker","M","I",24.9,7,40],
+[2476592,"R","Brownie Points","X","I",27.4,14,79.2,99],[2476593,"R","Brownie Scout","X","I",26.3,14,72,90],[2476535,"R","Rose Gold Runtz","X","H",26.2,14,79.2,99],
+[2590458,"R","Yellow Mermaid","X","S",22.5,14,79.2,99],[2476413,"R","Afternoon Delight #4","X","H",26.8,14,72,90],[2476577,"R","Animal Face","X","I",27.6,14,79.2,99],
+[2476487,"R","GMO","X","I",25.3,14,72,90],[2726557,"R","Graham Cracker","X","I",24.9,14,79.2,99],[2476663,"R","Chicken n' Wafflez","X","S",18.4,14,72,90],
+[2972076,"G","Cream Cake","F","H",18.5,14,52,65],[2996305,"G","Blue Sour Diesel","F","H",30.73,14,64,80],[2744598,"G","Watermelon Gushers","F","H",28.7,14,60,75],
+[2996324,"G","Sweet Cheeks","F","H",26.1,14,56,70],[2996235,"G","G13 Haze","F","S",23.58,14,56,70],[2721802,"G","Strawberry Banana","F","H",22.19,14,56,70],
+[2063803,"G","Platinum Garlic","F","I",18.9,14,52,65],
+[2701774,"G","Sherbcake","G","I",18,7,35],[2674509,"G","Rose Gold Runtz","G","H",24.7,7,35],[2668131,"G","Planet of the Grapes","G","I",21.1,7,25],
+[2661391,"G","Brownie Scout","G","I",27.9,7,30],[2989332,"G","Sky Kush OG","G","I",25.39,7,35],[2767703,"G","Chicken n' Wafflez","G","S",16.9,7,35],
+[2982466,"G","Gaslight","G","I",19.7,7,35],[2784920,"G","End Game","G","H",19,7,35],[2989316,"G","Lobster Boof","G","H",24.46,7,35],
+[2989291,"G","Divine Lime","G","I",24.66,7,35],[2989314,"G","Lemon Larry","G","S",24.4,7,35],[2739416,"G","Cereal Milk","G","H",22.4,7,35],
+[2870128,"G","Mothballs","G","H",22,7,30],[2674478,"G","FC Cook","G","H",21.4,7,35],[2721261,"G","Rainbow Pie","G","S",21.2,7,35],
+[2661445,"G","AK Skunk","G","H",21.13,7,35],[2721651,"G","Kev 18","G","H",20.8,7,35],[2951643,"G","White Truffle","G","I",20.4,7,35],
+[2653636,"G","Dulce De Uva","G","I",21.7,7,35],[2739445,"G","Jack's Delight","G","S",20.2,7,35],[2861454,"G","Z Burger","G","H",18.79,7,35],
+[2744663,"G","Strawberry Banana","G","S",18.7,7,35],[2750733,"G","Chimera","G","I",18.55,7,35],
+[2708675,"G","Gogurtz","G","H",25.2,28,99],[2996376,"G","Cherry Sourz","G","I",21.9,28,99],[2848445,"G","Dead Head","G","H",26.6,28,99],
+[2212662,"F","Strawberry Candy","S","S",27.8,7,50],[2807597,"F","Truffle Breath","S","H",20.5,7,45],[2872513,"C","Super Boof","S","H",26.59,7,48],
+[2990675,"L","Strawbanger","S","H",25.12,7,45],[2332309,"L","Sour Animal","S","H",24.27,7,45],[2746472,"L","Yellow Tail","S","H",27.59,7,45],
+[2694538,"L","Blue Zushi","S","H",24.83,7,45],[2244975,"L","Runtz","S","H",23.87,7,42],[2555877,"L","Pie Hoe","S","H",23.61,7,42],
+[2994299,"K","Lemon Cherry Gelato","S","I",24.6,7,40],[2923649,"T","Watermelon Gusherz","P","H",26,7,38]];
+const P=D.map(([id,b,n,f,t,thc,grams,price,was])=>{
+const[brand,bs]=B[b],form=FM[f];
+const p={url:BASE+id+"/"+bs+"-"+n.toLowerCase().replace(/[^a-z0-9]+/g,"-")+"/",brand,name:n,form,type:TY[t],thc,grams,price,was,ver:VER.has(id)};
+if(brand==="RYTHM"&&form==="Mini Buds")p.deal={pct:.25,txt:"Buy 2, get 25% off",need:"buy 2"};
+if(form==="Ground Flower"&&grams===7){p.fl="Ground Flower (shake)";if(price===35)p.deal={fixed:29,txt:"2 for $58",need:"buy 2"};else p.note="Marked down"}
+if(form==="Ground Flower")p.fl="Ground Flower (shake)";
+if(was)p.note=Math.round((1-price/was)*100)+"% off";
+return p});
+const S={q:"",size:"7g & 14g",form:"All",type:"All",sort:"ppg",deal:false};
+const $=id=>document.getElementById(id),m=n=>"$"+n.toFixed(2);
+const eff=p=>(S.deal&&p.deal)?(p.deal.fixed??p.price*(1-p.deal.pct)):p.price,ppg=p=>eff(p)/p.grams;
+const FORMS={"Mini Buds & Smalls":["Mini Buds","Smalls","Popcorn"],"Shake / Ground":["Ground Flower"],"Mixed Buds":["Mixed Buds"],"Flower":["Flower"]};
+function chips(el,key,opts){el.innerHTML=opts.map(o=>`<button class="chip${S[key]===o?" on":""}" data-v="${o}">${o}</button>`).join("");el.onclick=e=>{const v=e.target.dataset.v;if(v){S[key]=v;render()}}}
+function render(){
+chips($("size"),"size",["7g & 14g","7g","14g","28g","All sizes"]);
+chips($("form"),"form",["All",...Object.keys(FORMS)]);
+chips($("type"),"type",["All","Indica","Sativa","Hybrid"]);
+const ok=p=>S.size==="All sizes"||(S.size==="7g & 14g"?(p.grams===7||p.grams===14):p.grams===parseInt(S.size));
+const list=P.filter(p=>ok(p)&&(S.form==="All"||FORMS[S.form].includes(p.form))&&(S.type==="All"||p.type===S.type)&&`${p.name} ${p.brand} ${p.form}`.toLowerCase().includes(S.q.toLowerCase()));
+list.sort({ppg:(a,b)=>ppg(a)-ppg(b),thc:(a,b)=>b.thc-a.thc,name:(a,b)=>a.name.localeCompare(b.name)}[S.sort]);
+const minP=Math.min(...list.map(ppg));
+$("rows").innerHTML=list.length?list.map((p,i)=>{
+const e=eff(p),ud=S.deal&&p.deal,orig=p.was??(ud?p.price:null),top=ppg(p)===minP;
+return `<tr class="row t-${p.type}${top?" top1":""}"><td>${i+1}</td>
+<td><div class="nm"><a href="${p.url}" target="_blank" rel="noopener">${p.name} ↗</a></div>
+<div class="small">${p.brand} · ${p.grams}g · <span class="type ${p.type}">${p.type}</span></div>
+<span class="tag form">${p.fl||p.form}</span>${p.deal?`<span class="tag deal">${p.deal.txt}</span>`:""}${p.note?`<span class="tag deal">${p.note}</span>`:""}${p.ver?"":`<span class="tag warn">Dec 15 price</span>`}</td>
+<td class="sw"><i title="${p.type}">${p.type[0]}</i></td>
+<td class="num" data-l="THC">${p.thc}%</td>
+<td class="num" data-l="You pay"><span class="money">${m(e)}</span>${orig?` <s>${m(orig)}</s>`:""}${ud?`<div class="small">each, when you ${p.deal.need}</div>`:""}</td>
+<td class="num" data-l="Per gram"><span class="money ${top?"best":""}">${m(ppg(p))}</span></td>
+<td class="num" data-l="Cost for 7g"><span class="money">${m(ppg(p)*7)}</span></td>
+<td class="num" data-l="Cost for 14g"><span class="money">${m(ppg(p)*14)}</span></td></tr>`}).join(""):`<tr><td colspan="8" class="empty">Nothing matches those filters.</td></tr>`;
+const d=p=>p.deal?(p.deal.fixed??p.price*(1-p.deal.pct)):p.price,g=p=>d(p)/p.grams;
+const best=a=>a.slice().sort((x,y)=>g(x)-g(y))[0];
+const why=p=>(p.deal?p.deal.txt.toLowerCase():(p.note?p.note.toLowerCase():"no deal needed"))+(p.ver?"":" · Dec 15 price");
+const card=(l,p,f,u)=>p?`<div class="pod${f?" first":""}"><div class="lbl">${l}</div><div class="big">${m(d(p))}${u||""}</div><div class="nm"><a href="${p.url}" target="_blank" rel="noopener">${p.brand} ${p.name} ${p.fl||p.form} ↗</a></div><div class="how">${p.thc}% THC · ${m(g(p))}/g · ${why(p)}</div></div>`:"";
+const shake=P.filter(p=>p.form==="Ground Flower"&&p.grams===7);
+$("podium").innerHTML=card("Cheapest 7g",best(P.filter(p=>p.grams===7)),true)
++card("Cheapest 14g bag",best(P.filter(p=>p.grams===14)))
++card("Cheapest mini buds (rechecked today)",best(P.filter(p=>p.form==="Mini Buds")),false," / 7g")
++card("Strongest shake for $30 or less",shake.filter(p=>d(p)<=30).sort((a,b)=>b.thc-a.thc)[0]);
+}
+$("q").oninput=e=>{S.q=e.target.value;render()};
+$("sort").onchange=e=>{S.sort=e.target.value;render()};
+$("deal").onchange=e=>{S.deal=e.target.checked;render()};
+render();
+</script>
+</body>
+</html>
